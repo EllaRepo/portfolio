@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Eliab Erango - Professional Portfolio
 
-## Getting Started
+Welcome to the source code for my professional portfolio website. This project is a modern, responsive, and interactive web application built to showcase my skills as a Senior Software Engineer specializing in Embedded Firmware and Full-Stack Web Development.
 
-First, run the development server:
+## 🚀 Technologies Used
+
+This project leverages a modern "Digital Alchemy" tech stack:
+
+- **[Next.js 15+](https://nextjs.org/)**: The React framework for the web, using the **App Router** for modern architecture and performance.
+- **[Tailwind CSS](https://tailwindcss.com/)**: A utility-first CSS framework for rapid, responsive, and beautiful UI design.
+- **[Framer Motion](https://www.framer.com/motion/)**: A production-ready motion library for React, used for the complex animations (orbits, hover effects, entrance transitions).
+- **[Lucide React](https://lucide.dev/)**: Beautiful, consistent icon set.
+- **[TypeScript](https://www.typescriptlang.org/)**: For type safety and better developer experience.
+
+## 📂 Project Structure
+
+Here is an overview of the key directories and files:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+portfolio/
+├── app/                    # Next.js App Router directory
+│   ├── globals.css         # Global styles using Tailwind directives & custom variables
+│   ├── layout.tsx          # Root layout (HTML/Body, fonts, metadata)
+│   └── page.tsx            # Main Homepage (assembles all sections)
+│
+├── components/             # Reusable UI Components
+│   ├── Navbar.tsx          # Sticky navigation bar with Logo and Links
+│   ├── ProcessOrbit.tsx    # "Ideate-Design-Code" rotating animation
+│   ├── About.tsx           # "About Me" section
+│   ├── Skills.tsx          # Technical skills grid
+│   ├── Experience.tsx      # Professional history
+│   ├── Education.tsx       # Educational background
+│   ├── Projects.tsx        # Project showcase cards
+│   └── Contact.tsx         # Footer & Contact information
+│
+├── public/                 # Static Assets
+│   ├── logo.svg            # Custom SVG Logo (Transparent)
+│   └── my-photo.png        # profile photo
+│
+└── package.json            # Project dependencies and scripts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌟 Key Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1.  **Digital Alchemy Theme**: A dark, premium aesthetic combining "Slate Black" backgrounds with "Cyan" (Tech) and "Gold" accents.
+2.  **Interactive Animations**:
+    *   **Mosaic Background**: Tiles glow and fade on hover.
+    *   **Process Orbit**: A rotating solar-system style animation representing the software lifecycle.
+    *   **Scroll Animations**: Sections fade in and slide up as you scroll.
+3.  **Responsive Design**: Fully optimized for Mobile, Tablet, and Desktop.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Getting Started
 
-## Learn More
+To run this project locally:
 
-To learn more about Next.js, take a look at the following resources:
+1.  **Install Dependencies**:
+    ```bash
+    npm install
+    ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2.  **Run Development Server**:
+    ```bash
+    npm run dev
+    ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3.  **Build for Production**:
+    ```bash
+    npm run build
+    ```
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+© 2025 Eliab Erango. All rights reserved.
